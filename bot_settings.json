@@ -1,0 +1,47 @@
+{
+  "prices": {
+    "delivery": 4500,
+    "rent": 1000,
+    "buy": 4000
+  },
+  "subscriptions": [
+    {
+      "name": "Абонемент на 3 доставки",
+      "deliveries": 3,
+      "price": 12000,
+      "save": 1500
+    },
+    {
+      "name": "Абонемент на 5 доставок",
+      "deliveries": 5,
+      "price": 19000,
+      "save": 3500
+    },
+    {
+      "name": "Абонемент на 10 доставок",
+      "deliveries": 10,
+      "price": 35000,
+      "save": 10000
+    }
+  ],
+  "photos": {
+    "welcome": "AgACAgIAAxkBAANmadJEK1vIrNbA9UyvPGXxAYWndnQAAu4VaxuO9ZFKzlqAIfkFXNUBAAMCAAN4AAM7BA",
+    "catalog": "AgACAgIAAxkBAANpadJEVyOFVknnVf48sGo503uUdkwAAu8VaxuO9ZFKj6uvaBHBZZ4BAAMCAAN4AAM7BA",
+    "balance": "AgACAgIAAxkBAANsadJEg62EvolyIOnlojlhs7jRgSQAAvAVaxuO9ZFK8vIzPETtOFQBAAMCAAN4AAM7BA",
+    "topup": "AgACAgIAAxkBAANvadJEqgmfuju2n1ybzU69v2YCmqQAAvEVaxuO9ZFKsnzI1bJkW_YBAAMCAAN5AAM7BA",
+    "referral": "AgACAgIAAxkBAANyadJE2YWZdyiibiYZyp88B6yJE-YAAvIVaxuO9ZFKuRW0zRH4DbwBAAMCAAN4AAM7BA"
+  },
+  "bonus_percent": 5,
+  "bonus_threshold": 1000,
+  "referral_bonus": 50,
+  "low_balance_warning": 200
+,
+"warehouse": {
+    "lat": 60.391475,
+    "lon": 29.757808
+},
+"delivery_base_price": 4500,
+"delivery_price_per_km": 50,
+"delivery_max_distance": 1000,
+"use_osrm": true
+}
